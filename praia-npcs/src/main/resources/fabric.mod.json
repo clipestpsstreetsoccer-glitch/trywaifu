@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"praianpcs","version":"1.0.0","name":"Praia NPCs",
+ "environment":"*",
+ "entrypoints":{"main":["dev.zynex.npcs.PraiaMod"],"client":["dev.zynex.npcs.PraiaClient"]},
+ "depends":{"fabricloader":">=0.15.0","minecraft":"1.20.1","fabric-api":"*","java":">=17"}}
